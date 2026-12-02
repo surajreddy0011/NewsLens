@@ -83,18 +83,18 @@ S["errors"] = json.loads((C.RESULTS_DIR / "distilbert_errors.json").read_text())
 S["sum_examples"] = json.loads((C.RESULTS_DIR / "summarization_results.json").read_text())["examples"]
 
 S["team"] = [
-    {"name": "Suraj Sirikonda (lead)",
-     "work": "Problem definition, data acquisition and cleaning, system architecture and diagrams, pipeline integration, Gradio demo",
+    {"name": "Suraj Sirikonda",
+     "work": "Team lead; problem definition, data acquisition and cleaning, system architecture and diagrams, pipeline integration, Gradio demo",
      "sections": "Abstract, 1, 2, 3, 5.1-5.2"},
     {"name": "Badrinath Nooka",
      "work": "TF-IDF + LR baseline, DistilBERT fine-tuning (length-bucketed training) and test evaluation, classification error analysis",
      "sections": "4.2, 5.3, 5.7, 6.1"},
-    {"name": "Madhu Karishma",
-     "work": "NER evaluation on CoNLL-2003; Lead-3, TextRank, T5-small and DistilBART summarization with ROUGE evaluation",
-     "sections": "5.4-5.5, 6.2-6.3"},
     {"name": "Preetham",
      "work": "Extractive QA reader and SQuAD evaluation, semantic retrieval (TF-IDF vs MiniLM), result figures, discussion",
      "sections": "4.1, 5.6, 6.4-6.6, 7, 8"},
+    {"name": "Madhu Karishma",
+     "work": "NER evaluation on CoNLL-2003; Lead-3, TextRank, T5-small and DistilBART summarization with ROUGE evaluation",
+     "sections": "5.4-5.5, 6.2-6.3"},
 ]
 
 # ---- abstract, keywords and narrative strings (numbers filled from the results) ----

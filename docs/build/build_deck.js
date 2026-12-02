@@ -19,14 +19,14 @@ const THEME = {
   colors: {
     dk1: "1F2A37", lt1: "FFFFFF", dk2: "14213D", lt2: "F3F4F6",
     accent1: "0E7490", accent2: "F59E0B", accent3: "9CA3AF", accent4: "60A5FA",
-    accent5: "4338CA", accent6: "B45309", hlink: "0E7490", folHlink: "4338CA",
+    accent5: "4338CA", accent6: "B45309", hlink: "F59E0B", folHlink: "F59E0B",
   },
 };
 const HEX = THEME.colors;
 const pres = new pptxgen();
 pres.layout = "LAYOUT_16x9";
 pres.title = "NewsLens: Multi-Task Transformer Pipeline for News Understanding";
-pres.author = "Suraj Sirikonda, Badrinath Nooka, Madhu Karishma, Preetham";
+pres.author = "Suraj Sirikonda, Badrinath Nooka, Preetham, Madhu Karishma";
 pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
 const C = pres.SchemeColor;
 
@@ -106,12 +106,12 @@ const ret = R.retrieval;
   s.addImage({ data: await icon("FaNewspaper", "#F59E0B"), x: 0.6, y: 0.65, w: 0.55, h: 0.55, altText: "Newspaper icon" });
   s.addText("NewsLens: one pipeline, five ways to understand the news", { placeholder: "title" });
   s.addText("A multi-task transformer system for topic classification, entity extraction, summarization, related-story search and question answering", { placeholder: "body" });
-  const team = ["Suraj Sirikonda", "Badrinath Nooka", "Madhu Karishma", "Preetham"];
+  const team = ["Suraj Sirikonda", "Badrinath Nooka", "Preetham", "Madhu Karishma"];
   team.forEach((n, i) => {
     s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.6 + i * 2.2, y: 4.35, w: 2.0, h: 0.5, rectRadius: 0.25, fill: { color: "FFFFFF", transparency: 88 }, line: { type: "none" }, objectName: "Team chip" });
     s.addText(n, { x: 0.6 + i * 2.2, y: 4.35, w: 2.0, h: 0.5, align: "center", valign: "middle", fontSize: 13, bold: true, color: C.background1, margin: 0, isTextBox: true });
   });
-  s.addText("Natural Language Processing · Final Project", { x: 0.6, y: 5.0, w: 8.8, h: 0.3, fontSize: 11, color: "9CA3AF", margin: 0, isTextBox: true });
+  s.addText("University of Central Missouri  ·  Course: NLP  ·  Instructor: Tsai  ·  December 3, 2026", { x: 0.6, y: 5.0, w: 8.8, h: 0.3, fontSize: 11, color: "9CA3AF", margin: 0, isTextBox: true });
   s.addNotes("SURAJ: Good morning. We are Suraj, Badrinath, Madhu and Preetham, and our project is NewsLens: a multi-task NLP pipeline that turns any raw news article into a structured news brief. I will introduce the problem, the architecture and the data; Badrinath will cover the classifier we fine-tuned; Madhu will cover entity recognition and summarization; and Preetham will cover question answering, retrieval, the live demo and our conclusions.");
 
   // =============================================================== 2 Problem (Suraj)
@@ -382,7 +382,7 @@ const ret = R.retrieval;
   });
   s.addText([{ text: "Future work: ", options: { bold: true, color: HEX.accent2 } }, { text: "train and evaluate a BiLSTM baseline on the same data; complete the full DistilBERT schedule on all training data; fine-tune NER and summarization on recent news; add factual-consistency checks; support multiple languages." }],
     { x: 0.5, y: 3.45, w: 9.0, h: 1.0, fontSize: 14, color: "E5E7EB", margin: 0, valign: "top", isTextBox: true });
-  s.addText("Thank you! Questions?   ·   Code: GitHub repository (link on BrightSpace)", { x: 0.5, y: 4.75, w: 8.3, h: 0.4, fontSize: 14, bold: true, color: C.background1, margin: 0, isTextBox: true });
+  s.addText([{ text: "Thank you! Questions?   ·   Code: " }, { text: "https://github.com/surajreddy0011/NewsLens", options: { hyperlink: { url: "https://github.com/surajreddy0011/NewsLens" }, color: HEX.accent2 } }], { x: 0.5, y: 4.75, w: 8.3, h: 0.4, fontSize: 14, bold: true, color: C.background1, margin: 0, isTextBox: true });
   s.addNotes(`PREETHAM: To conclude: fine-tuning DistilBERT for just ${cfg.bert_epochs_trained} epoch beat a TF-IDF baseline trained on the same data, ${pc(dB.accuracy, 2)} versus ${pc(tB.accuracy, 2)} percent accuracy. The pre-trained components we evaluated give strong entity recognition, question answering and retrieval, and extractive outputs keep the brief factual. The whole system runs on a laptop CPU. For future work, we will add a BiLSTM baseline, complete the full fine-tuning schedule on all data, adapt the pre-trained models to recent news and add factual-consistency checks. Thank you, we are happy to take questions.`);
 
   const out_ = path.join(ROOT, "docs", "NewsLens_Presentation.pptx");

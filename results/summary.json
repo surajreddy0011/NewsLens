@@ -405,8 +405,8 @@
   },
   "team": [
     {
-      "name": "Suraj Sirikonda (lead)",
-      "work": "Problem definition, data acquisition and cleaning, system architecture and diagrams, pipeline integration, Gradio demo",
+      "name": "Suraj Sirikonda",
+      "work": "Team lead; problem definition, data acquisition and cleaning, system architecture and diagrams, pipeline integration, Gradio demo",
       "sections": "Abstract, 1, 2, 3, 5.1-5.2"
     },
     {
@@ -415,14 +415,14 @@
       "sections": "4.2, 5.3, 5.7, 6.1"
     },
     {
-      "name": "Madhu Karishma",
-      "work": "NER evaluation on CoNLL-2003; Lead-3, TextRank, T5-small and DistilBART summarization with ROUGE evaluation",
-      "sections": "5.4-5.5, 6.2-6.3"
-    },
-    {
       "name": "Preetham",
       "work": "Extractive QA reader and SQuAD evaluation, semantic retrieval (TF-IDF vs MiniLM), result figures, discussion",
       "sections": "4.1, 5.6, 6.4-6.6, 7, 8"
+    },
+    {
+      "name": "Madhu Karishma",
+      "work": "NER evaluation on CoNLL-2003; Lead-3, TextRank, T5-small and DistilBART summarization with ROUGE evaluation",
+      "sections": "5.4-5.5, 6.2-6.3"
     }
   ],
   "abstract": "Readers, analysts and media-monitoring teams face far more news than they can read, and existing tools either rely on brittle keyword rules or on expensive generative models that can hallucinate facts. This project presents NewsLens, a modular, multi-task Natural Language Processing pipeline that converts any English news article into a structured brief containing its topic, named entities, an abstractive summary, semantically related stories and extractive answers to user questions. We cleaned and de-duplicated 127,491 AG News articles (189,655 sentences) and fine-tuned a DistilBERT transformer for topic classification for one epoch on 20,000 articles, comparing it with a TF-IDF + logistic-regression baseline trained on the same 20,000 articles. The other stages use pre-trained transformer models without further training, each compared with an alternative on a public benchmark: CoNLL-2003 for named entity recognition, CNN/DailyMail for summarization, SQuAD v1.1 for question answering and the AG News test set for retrieval. The fine-tuned DistilBERT reached 91.32% accuracy, 91.60% macro-precision, 91.32% macro-recall and 91.34% macro-F1 on the 7,600-article test set, 1.15 accuracy points above TF-IDF + LR (90.17%). BERT-base-NER achieved 91.70% entity F1, DistilBART-CNN obtained the best ROUGE-1 (41.56 versus 39.75 for Lead-3), TinyRoBERTa reached 90.08 F1 on SQuAD, and MiniLM embeddings improved retrieval Precision@5 from 78.54% to 83.47% over TF-IDF. The complete system runs on a laptop CPU and is demonstrated through an interactive web application.",

@@ -1,6 +1,8 @@
 # NewsLens: A Multi-Task Transformer Pipeline for News Understanding
 
-**Course term project for Natural Language Processing (Fall 2026)**
+**University of Central Missouri · Course: NLP · Instructor: Tsai**
+
+Code: https://github.com/surajreddy0011/NewsLens
 
 ## Team
 
@@ -8,8 +10,8 @@
 |---|---|
 | **Suraj Sirikonda** (team lead) | Problem definition, data acquisition and cleaning (`src/data_prep.py`), system architecture, pipeline integration (`src/pipeline.py`), Gradio demo (`app.py`) |
 | **Badrinath Nooka** | Topic classification: TF-IDF + Logistic Regression baseline (`src/train_baselines.py`), DistilBERT fine-tuning and evaluation (`src/train_transformer.py`, `src/eval_distilbert.py`), error analysis |
-| **Madhu Karishma** | Named Entity Recognition evaluation (`src/eval_ner.py`), extractive and abstractive summarization (`src/summarizers.py`, `src/eval_summarization.py`) |
 | **Preetham** | Extractive question answering and semantic retrieval (`src/eval_qa_retrieval.py`), result visualisation (`src/make_figures.py`), evaluation write-up |
+| **Madhu Karishma** | Named Entity Recognition evaluation (`src/eval_ner.py`), extractive and abstractive summarization (`src/summarizers.py`, `src/eval_summarization.py`) |
 
 ## Introduction
 
