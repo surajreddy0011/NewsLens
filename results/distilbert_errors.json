@@ -1,0 +1,152 @@
+[
+  {
+    "text": "Brewers buyer expected to step out of the shadows Monday MILWAUKEE - Paul Attanasio says the story of his brother buying a baseball team is like a script straight out of Hollywood. He should know.",
+    "true": "Business",
+    "pred": "Sports",
+    "conf": 0.991
+  },
+  {
+    "text": "Special to ESPN.com It 's the age old question: quot;What do you give to the man who 's been everything? quot;. Only time will tell whether Phil Knight 's retirement will be as long-lived as so many players he paid to endorse Nike.",
+    "true": "Business",
+    "pred": "Sports",
+    "conf": 0.991
+  },
+  {
+    "text": "How to take the perfect penalty A sports psychologist says how footballers should prepare themselves for the high-pressure penalties.",
+    "true": "Sci/Tech",
+    "pred": "Sports",
+    "conf": 0.989
+  },
+  {
+    "text": "US football: Patriots' historic win New England win a record-tying 18th straight game - plus an NFL round-up.",
+    "true": "World",
+    "pred": "Sports",
+    "conf": 0.989
+  },
+  {
+    "text": "Bryant Makes First Appearance at Trial (AP) AP - NBA star Kobe Bryant arrived at his sexual assault trial Monday as attorneys in the case who spent the weekend poring over questionnaires prepared to question potential jurors individually.",
+    "true": "Sci/Tech",
+    "pred": "Sports",
+    "conf": 0.988
+  },
+  {
+    "text": "Philippines mourns dead in Russian school siege The Philippines Saturday expressed quot;deepest sympathy quot; to the families of the dead in the Russian school siege on Friday, in which 322 people were killed when Russian troops stormed",
+    "true": "Sci/Tech",
+    "pred": "World",
+    "conf": 0.986
+  },
+  {
+    "text": "Banks seek court ruling over F1 Three banks go to the High Court in London seeking a ruling which could lead to Bernie Ecclestone losing control of Formula One racing.",
+    "true": "Business",
+    "pred": "Sports",
+    "conf": 0.984
+  },
+  {
+    "text": "Bush Scraps Most U.S. Sanctions on Libya (Reuters) Reuters - President Bush on Monday formally ended the U.S. trade embargo on Libya to reward it for giving up weapons of mass destruction but left in place U.S. terrorism-related sanctions.",
+    "true": "Sci/Tech",
+    "pred": "World",
+    "conf": 0.983
+  },
+  {
+    "text": "Before-the-Bell: GenCorp Falls 5.6 Pct. (Reuters) Reuters - Shares of GenCorp Inc. fell 5.6 percent before the opening bell on Monday after investment fund Steel Partners withdrew its proposal to acquire the aerospace and real estate company.",
+    "true": "Sci/Tech",
+    "pred": "Business",
+    "conf": 0.983
+  },
+  {
+    "text": "Argentina Basketball Coach Magnano Quits Ruben Magnano, who coached Argentina to the Olympic basketball gold medal in Athens, resigned Thursday to accept a coaching job in Italy.",
+    "true": "World",
+    "pred": "Sports",
+    "conf": 0.982
+  },
+  {
+    "text": "Revolving Door IN Aylwin B. Lewis, president of Yum Brands, as chief executive of Kmart.",
+    "true": "World",
+    "pred": "Business",
+    "conf": 0.981
+  },
+  {
+    "text": "Legendary all-rounder Miller dies Keith Miller, arguably Australia's greatest all-rounder in Test cricket, has died in Melbourne aged 84.",
+    "true": "World",
+    "pred": "Sports",
+    "conf": 0.98
+  },
+  {
+    "text": "Ban for former Ahold executives Dutch retailer Ahold's former chairman and its ex-finance officer are barred from executive posts as part of a US fraud case settlement.",
+    "true": "World",
+    "pred": "Business",
+    "conf": 0.979
+  },
+  {
+    "text": "Mars water tops science honours The discovery that salty, acidic water once flowed across the surface of Mars has topped a list of the 10 key scientific advances of 2004.",
+    "true": "World",
+    "pred": "Sci/Tech",
+    "conf": 0.979
+  },
+  {
+    "text": "Embattled Mortgage Giant Agrees to Meet New Standards Fannie Mae agreed to keep more cash on hand while it corrects accounting problems, a U.S. regulator said.",
+    "true": "World",
+    "pred": "Business",
+    "conf": 0.979
+  },
+  {
+    "text": "Telescope snaps distant 'planet' The first direct image of a planet circling another star may have been obtained by a US-European team of astronomers.",
+    "true": "World",
+    "pred": "Sci/Tech",
+    "conf": 0.979
+  },
+  {
+    "text": "F1: British Grand Prix ruled out Jackie Stewart rejects Bernie Ecclestone's claims that the British Grand Prix is dead.",
+    "true": "World",
+    "pred": "Sports",
+    "conf": 0.978
+  },
+  {
+    "text": "England humble Sprinboks Charlie Hodgson scores 27 points as England overwhelm the Springboks at Twickenham.",
+    "true": "World",
+    "pred": "Sports",
+    "conf": 0.978
+  },
+  {
+    "text": "Greenspan: Debt, home prices not dangerous The record level of debt carried by American households and soaring home prices do not appear to represent serious threats to the US economy, Federal Reserve Chairman Alan Greenspan said Tuesday.",
+    "true": "Sci/Tech",
+    "pred": "Business",
+    "conf": 0.978
+  },
+  {
+    "text": "Henman Sails at the Swiss Indoors By Mark Ledsom BASEL (Reuters) - Britain's world number four Tim Henmanwon his opening match at the Swiss Indoors tennis tournamentwith little difficulty on Wednesday, beating Frenchman AntonyDupuis 6-3, 6-4.",
+    "true": "World",
+    "pred": "Sports",
+    "conf": 0.978
+  },
+  {
+    "text": "Gas prices up 5 cents after Hurricane Ivan CAMARILLO, Calif. - Gas prices jumped more than 5 cents a gallon in the past two weeks, largely because of supply problems related to Hurricane Ivan, an industry analyst said.",
+    "true": "Sci/Tech",
+    "pred": "Business",
+    "conf": 0.977
+  },
+  {
+    "text": "Senate Panel Gives NASA Extra Money (AP) AP - NASA would get $16.4 billion next year under a bill a Senate committee approved Tuesday, reversing a decision by House lawmakers to cut the space agency's budget below this year's levels.",
+    "true": "World",
+    "pred": "Sci/Tech",
+    "conf": 0.977
+  },
+  {
+    "text": "Tyncastle sale gets official go ahead Of the votes received by proxy and from shareholders in the room at a stormy extraordinary general meeting last night, 62.5 were in favour of the resolution.",
+    "true": "Sports",
+    "pred": "Business",
+    "conf": 0.976
+  },
+  {
+    "text": "Indonesian diplomats asked to help improve RI 's bad image JAKARTA (Antara): President Susilo Yudhoyono asked Indonesian diplomats on Monday to help the government improve Indonesia 's bad image.",
+    "true": "Business",
+    "pred": "World",
+    "conf": 0.975
+  },
+  {
+    "text": "Live: Olympics day four Richard Faulds and Stephen Parry are going for gold for Great Britain on day four in Athens.",
+    "true": "World",
+    "pred": "Sports",
+    "conf": 0.975
+  }
+]

@@ -1,0 +1,86 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/131 [00:00<?, ?it/s]Loading weights: 100%|██████████| 131/131 [00:00<00:00, 5270.14it/s]
+[transformers] Please make sure the generation config includes `forced_bos_token_id=0`. 
+Loading weights:   0%|          | 0/262 [00:00<?, ?it/s]Loading weights: 100%|██████████| 262/262 [00:00<00:00, 19118.09it/s]
+Lead-3: 8/100
+Lead-3: 16/100
+Lead-3: 24/100
+Lead-3: 32/100
+Lead-3: 40/100
+Lead-3: 48/100
+Lead-3: 56/100
+Lead-3: 64/100
+Lead-3: 72/100
+Lead-3: 80/100
+Lead-3: 88/100
+Lead-3: 96/100
+Lead-3: 100/100
+{"model": "Lead-3", "rouge1": 39.75, "rouge2": 16.67, "rougeL": 24.92, "avg_words": 78.2, "ms_per_article": 0.5, "n_articles": 100}
+TextRank: 8/100
+TextRank: 16/100
+TextRank: 24/100
+TextRank: 32/100
+TextRank: 40/100
+TextRank: 48/100
+TextRank: 56/100
+TextRank: 64/100
+TextRank: 72/100
+TextRank: 80/100
+TextRank: 88/100
+TextRank: 96/100
+TextRank: 100/100
+{"model": "TextRank", "rouge1": 35.45, "rouge2": 13.8, "rougeL": 23.12, "avg_words": 82.9, "ms_per_article": 3.0, "n_articles": 100}
+T5-small: 8/100
+T5-small: 16/100
+T5-small: 24/100
+T5-small: 32/100
+T5-small: 40/100
+T5-small: 48/100
+T5-small: 56/100
+T5-small: 64/100
+T5-small: 72/100
+T5-small: 80/100
+T5-small: 88/100
+T5-small: 96/100
+T5-small: 100/100
+{"model": "T5-small", "rouge1": 37.66, "rouge2": 15.89, "rougeL": 25.87, "avg_words": 43.2, "ms_per_article": 1721.3, "n_articles": 100}
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 8/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 16/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 24/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 32/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 40/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 48/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 56/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 64/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 72/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 80/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 88/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 96/100
+[transformers] Both `max_new_tokens` (=90) and `max_length`(=142) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `min_new_tokens` (=20) and `min_length`(=56) seem to have been set. `min_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+DistilBART-CNN-6-6: 100/100
+{"model": "DistilBART-CNN-6-6", "rouge1": 41.56, "rouge2": 18.44, "rougeL": 28.71, "avg_words": 49.7, "ms_per_article": 5700.1, "n_articles": 100}

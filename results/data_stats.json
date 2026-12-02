@@ -1,0 +1,20 @@
+{
+  "raw_train": 120000,
+  "raw_test": 7600,
+  "duplicates_removed": 103,
+  "train_test_leakage_removed": 6,
+  "train": 114891,
+  "val": 5000,
+  "test": 7600,
+  "total_articles": 127491,
+  "total_sentences": 189655,
+  "total_tokens": 4832602,
+  "mean_words_per_article": 37.91,
+  "max_words_per_article": 177,
+  "label_distribution_train": {
+    "World": 28734,
+    "Sports": 28734,
+    "Business": 28726,
+    "Sci/Tech": 28697
+  }
+}

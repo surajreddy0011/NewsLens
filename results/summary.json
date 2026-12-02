@@ -1,0 +1,498 @@
+{
+  "classification": {
+    "TF-IDF+LR (20k)": {
+      "accuracy": 0.9017,
+      "precision_macro": 0.9013,
+      "recall_macro": 0.9017,
+      "f1_macro": 0.9014,
+      "inference_ms_per_article": 0.0004,
+      "parameters": 265400,
+      "train_size": 20000,
+      "f1_per_class": {
+        "World": 0.9027,
+        "Sports": 0.9606,
+        "Business": 0.8646,
+        "Sci/Tech": 0.8777
+      },
+      "confusion_matrix": [
+        [
+          1702,
+          64,
+          86,
+          48
+        ],
+        [
+          27,
+          1855,
+          9,
+          9
+        ],
+        [
+          77,
+          21,
+          1635,
+          167
+        ],
+        [
+          65,
+          22,
+          152,
+          1661
+        ]
+      ]
+    },
+    "DistilBERT (20k, 1 epoch)": {
+      "accuracy": 0.9132,
+      "precision_macro": 0.916,
+      "recall_macro": 0.9132,
+      "f1_macro": 0.9134,
+      "inference_ms_per_article": 15.38,
+      "parameters": 66956548,
+      "train_size": 20000,
+      "f1_per_class": {
+        "World": 0.9122,
+        "Sports": 0.9765,
+        "Business": 0.8779,
+        "Sci/Tech": 0.8872
+      },
+      "confusion_matrix": [
+        [
+          1651,
+          46,
+          126,
+          77
+        ],
+        [
+          16,
+          1868,
+          13,
+          3
+        ],
+        [
+          30,
+          5,
+          1754,
+          111
+        ],
+        [
+          23,
+          7,
+          203,
+          1667
+        ]
+      ]
+    }
+  },
+  "summarization": [
+    {
+      "model": "Lead-3",
+      "rouge1": 39.75,
+      "rouge2": 16.67,
+      "rougeL": 24.92,
+      "avg_words": 78.2,
+      "ms_per_article": 0.5,
+      "n_articles": 100
+    },
+    {
+      "model": "TextRank",
+      "rouge1": 35.45,
+      "rouge2": 13.8,
+      "rougeL": 23.12,
+      "avg_words": 82.9,
+      "ms_per_article": 3.0,
+      "n_articles": 100
+    },
+    {
+      "model": "T5-small",
+      "rouge1": 37.66,
+      "rouge2": 15.89,
+      "rougeL": 25.87,
+      "avg_words": 43.2,
+      "ms_per_article": 1721.3,
+      "n_articles": 100
+    },
+    {
+      "model": "DistilBART-CNN-6-6",
+      "rouge1": 41.56,
+      "rouge2": 18.44,
+      "rougeL": 28.71,
+      "avg_words": 49.7,
+      "ms_per_article": 5700.1,
+      "n_articles": 100
+    }
+  ],
+  "ner": [
+    {
+      "model": "BERT-base-NER",
+      "hf_id": "dslim/bert-base-NER",
+      "precision": 0.9177,
+      "recall": 0.9162,
+      "f1": 0.917,
+      "per_type_f1": {
+        "LOC": 0.928,
+        "MISC": 0.771,
+        "ORG": 0.9065,
+        "PER": 0.9647
+      },
+      "sentences": 1000,
+      "tokens": 12145,
+      "ms_per_sentence": 25.98,
+      "parameters": 107726601
+    },
+    {
+      "model": "DistilBERT-NER",
+      "hf_id": "dslim/distilbert-NER",
+      "precision": 0.892,
+      "recall": 0.8983,
+      "f1": 0.8951,
+      "per_type_f1": {
+        "LOC": 0.9068,
+        "MISC": 0.7319,
+        "ORG": 0.8716,
+        "PER": 0.9581
+      },
+      "sentences": 1000,
+      "tokens": 12145,
+      "ms_per_sentence": 13.21,
+      "parameters": 65197833
+    }
+  ],
+  "qa": [
+    {
+      "model": "DistilBERT-SQuAD",
+      "hf_id": "distilbert/distilbert-base-cased-distilled-squad",
+      "exact_match": 79.1,
+      "f1": 86.79,
+      "ms_per_question": 68.5,
+      "parameters": 65192450,
+      "n_questions": 1000
+    },
+    {
+      "model": "TinyRoBERTa-SQuAD2",
+      "hf_id": "deepset/tinyroberta-squad2",
+      "exact_match": 82.2,
+      "f1": 90.08,
+      "ms_per_question": 68.7,
+      "parameters": 81529346,
+      "n_questions": 1000
+    }
+  ],
+  "retrieval": [
+    {
+      "model": "TF-IDF cosine",
+      "P@5": 0.7854,
+      "P@10": 0.7543,
+      "MRR": 0.8902,
+      "index_time_s": 3.7
+    },
+    {
+      "model": "MiniLM-L6 (SBERT)",
+      "P@5": 0.8347,
+      "P@10": 0.8202,
+      "MRR": 0.9063,
+      "index_time_s": 43.7
+    }
+  ],
+  "data": {
+    "raw_train": 120000,
+    "raw_test": 7600,
+    "duplicates_removed": 103,
+    "train_test_leakage_removed": 6,
+    "train": 114891,
+    "val": 5000,
+    "test": 7600,
+    "total_articles": 127491,
+    "total_sentences": 189655,
+    "total_tokens": 4832602,
+    "mean_words_per_article": 37.91,
+    "max_words_per_article": 177,
+    "label_distribution_train": {
+      "World": 28734,
+      "Sports": 28734,
+      "Business": 28726,
+      "Sci/Tech": 28697
+    }
+  },
+  "env": {
+    "python": "3.14.6",
+    "torch": "2.15.0",
+    "transformers": "5.25.0",
+    "datasets": "5.2.0",
+    "sklearn": "1.9.1",
+    "gradio": "6.33.0",
+    "sentence_transformers": "6.3.0",
+    "macos": "14.2.1",
+    "cpu": "Apple M1",
+    "cores": 8,
+    "perf_cores": 4,
+    "eff_cores": 4,
+    "ram_gb": 8,
+    "torch_threads": 4
+  },
+  "cfg": {
+    "seed": 42,
+    "subset": 20000,
+    "max_len": 96,
+    "val_size": 5000,
+    "bert_epochs_trained": 1,
+    "bert_epochs_planned": 2,
+    "bert_steps": 625,
+    "bert_steps_planned": 1250,
+    "warmup_steps": 125,
+    "bert_batch": 32,
+    "bert_lr": 5e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "bucket_mega": 50,
+    "bert_val": [
+      0.9102
+    ],
+    "loss_first": {
+      "step": 50,
+      "loss": 1.2395
+    },
+    "loss_last": {
+      "step": 600,
+      "loss": 0.2388
+    },
+    "eval_device": "cpu",
+    "len_coverage_pct": 98.9,
+    "mean_wordpieces": 50.5,
+    "tfidf": {
+      "ngram": "1-2",
+      "min_df": 2,
+      "max_features": 200000,
+      "C": 4.0,
+      "max_iter": 1000
+    },
+    "distilbert_arch": {
+      "layers": 6,
+      "dim": 768,
+      "heads": 12,
+      "hidden_dim": 3072,
+      "vocab": 30522,
+      "dropout": 0.1,
+      "cls_dropout": 0.2
+    },
+    "pipeline": {
+      "ner_threshold": 0.8,
+      "min_words_abstractive": 60,
+      "gen_min": 20,
+      "gen_max": 90,
+      "beams": 4,
+      "no_repeat_ngram": 3,
+      "sum_max_input": 512,
+      "qa_window": 384,
+      "qa_stride": 128,
+      "qa_nbest": 20,
+      "qa_max_answer": 30,
+      "related_k": 5,
+      "min_article_words": 5,
+      "emb_dim": 384,
+      "index_size": 7600
+    },
+    "sum_eval_n": 100,
+    "ner_eval_n": 1000,
+    "qa_eval_n": 1000
+  },
+  "figsize": {
+    "cls_per_class_f1": [
+      1574,
+      694
+    ],
+    "cls_comparison": [
+      1574,
+      774
+    ],
+    "cls_confusion_distilbert": [
+      974,
+      814
+    ],
+    "summarization_rouge": [
+      1574,
+      734
+    ],
+    "qa_retrieval": [
+      1974,
+      734
+    ],
+    "ner_f1": [
+      1374,
+      647
+    ],
+    "distilbert_loss": [
+      1174,
+      614
+    ],
+    "workflow": [
+      1900,
+      486
+    ],
+    "architecture": [
+      1900,
+      1056
+    ]
+  },
+  "errors": [
+    {
+      "text": "Brewers buyer expected to step out of the shadows Monday MILWAUKEE - Paul Attanasio says the story of his brother buying a baseball team is like a script straight out of Hollywood. He should know.",
+      "true": "Business",
+      "pred": "Sports",
+      "conf": 0.991
+    },
+    {
+      "text": "Special to ESPN.com It 's the age old question: quot;What do you give to the man who 's been everything? quot;. Only time will tell whether Phil Knight 's retirement will be as long-lived as so many players he paid to endorse Nike.",
+      "true": "Business",
+      "pred": "Sports",
+      "conf": 0.991
+    },
+    {
+      "text": "How to take the perfect penalty A sports psychologist says how footballers should prepare themselves for the high-pressure penalties.",
+      "true": "Sci/Tech",
+      "pred": "Sports",
+      "conf": 0.989
+    },
+    {
+      "text": "US football: Patriots' historic win New England win a record-tying 18th straight game - plus an NFL round-up.",
+      "true": "World",
+      "pred": "Sports",
+      "conf": 0.989
+    },
+    {
+      "text": "Bryant Makes First Appearance at Trial (AP) AP - NBA star Kobe Bryant arrived at his sexual assault trial Monday as attorneys in the case who spent the weekend poring over questionnaires prepared to question potential jurors individually.",
+      "true": "Sci/Tech",
+      "pred": "Sports",
+      "conf": 0.988
+    },
+    {
+      "text": "Philippines mourns dead in Russian school siege The Philippines Saturday expressed quot;deepest sympathy quot; to the families of the dead in the Russian school siege on Friday, in which 322 people were killed when Russian troops stormed",
+      "true": "Sci/Tech",
+      "pred": "World",
+      "conf": 0.986
+    }
+  ],
+  "sum_examples": {
+    "Lead-3": [
+      "(CNN) I see signs of a revolution everywhere. I see it in the op-ed pages of the newspapers, and on the state ballots in nearly half the country. I see it in politicians who once preferred to play it safe with this explosive issue but are now willing to stake their political futures on it.",
+      "He looks barely teenage. But this child has amassed thousands of Twitter followers with his pictorial updates of 'gang life'. The baby-faced boy from Memphis, Tennessee, poses with guns, cash, and bags of what looks like marijuana.",
+      "New Jersey Governor Chris Christie wasn't looking too presidential Tuesday night when he got into a heated debate with a veteran teacher at a town hall meeting. And now the state's largest teacher's union is calling him out for his 'bullying' behavior. 'He's always taken a very nasty and disrespectful tone with teachers and other individuals who dare to question him at these events,' Steve Wollmer of the NJ Education Association told NJ.com."
+    ],
+    "TextRank": [
+      "I see this medical marijuana revolution in surprising places. The word revolution, comes from the Latin revolutio, to \"turn around.\" I had my own turn around a couple of years ago, and at the time it was a lonely place to hold a supportive position on medical marijuana. They want marijuana to be rescheduled.",
+      "Baby-faced: This little boy has amassed more than 3,000 followers on Twitter with pictures like these . In many pictures he is smoking suspicious substances, with captions such as 'High Life' Backlash: The boy, from Memphis, has prompted a wave of critics calling his stunts 'sad' In one video he laughs and points the gun at the camera in an apparent attempt to look menacing - as adults laugh in the background. Guns: The little boy, who appears to be barely teenage, regularly poses for his followers with guns .",
+      "'You do know that? 'I wanna know how you know that. Perhaps the reason why Wollmer and his union responded sharply to Christie's town hall meeting Tuesday night, is that he blamed the union for their role in the current pension system."
+    ],
+    "T5-small": [
+      "a majority of americans favor legalization, with 77% supporting it for medical purposes. a medical marijuana revolution has risen 11 points in the past few years alone. the revolution is burning white hot among young people, but also shows up among parents and grandparents.",
+      "the little boy, from Memphis, has amassed more than 3,000 followers on twitter. he regularly poses with guns, cash, and bags of what looks like marijuana.",
+      "'he's always taken a nasty and disrespectful tone with teachers and other individuals who dare to question him at these events,' said the state's largest teacher's union. the state originally wanted $8.9billion from the oil company, and Mooney says that would have had a huge impact on pensions for public employees."
+    ],
+    "DistilBART-CNN-6-6": [
+      "For the first time a majority, 53% of Americans favor its legalization, with 77% supporting it for medical purposes . Support for legalization has risen 11 points in the past few years alone .",
+      "Baby-faced boy from Memphis, Tennessee, poses with guns, cash, and bags of what looks like marijuana . Tweets include the phrases, 'I need a bad b****', 'f*** da police', and 'gang sh** n****' He has prompted a wave of critics calling his stunts 'sad'",
+      "New Jersey's largest teacher's union is calling him out for his 'bullying' behavior at a Tuesday night town hall meeting . Kathy Mooney, a high school English Teacher from Roselle Park, questioned Christie's decision-making behind a $225million legal settlement with oil company ExxonMobil . Christie settled the deal for"
+    ],
+    "reference": [
+      "CNN's Dr. Sanjay Gupta says we should legalize medical marijuana now .\nHe says he knows how easy it is do nothing \"because I did nothing for too long\"",
+      "Child has amassed thousands of Twitter followers with 'gang life' photos .\nIn one video he points gun at camera as adults look on unfazed .\nHis tweets have prompted backlash with calls for intervention .",
+      "The presidential hopeful held a town hall meeting in Kenilworth on Tuesday .\nDuring the meeting, high school English teacher Kathy Mooney got up to ask the governor a question about pensions .\nShe asked why he didn't seek a higher legal settlement in a case with ExxonMobil that would have contributed to the state's pension system .\nChristie responded by repeatedly asking how much Mooney knew about the deal instead of answering her question ."
+    ],
+    "article_start": [
+      "(CNN) I see signs of a revolution everywhere. I see it in the op-ed pages of the newspapers, and on the state ballots in nearly half the country. I see it in politicians who once preferred to play it safe with this explosive issue but are now willing to stake their political futures on it. I see the revolution in the eyes of sterling scientists, previously reluctant to dip a toe into this heavily stigmatized world, who are diving in head first. I see it in the new surgeon general who cites data showing just how helpful it can be. I see a revolution in the attitudes of everyday Americans. For t",
+      "He looks barely teenage. But this child has amassed thousands of Twitter followers with his pictorial updates of 'gang life'. The baby-faced boy from Memphis, Tennessee, poses with guns, cash, and bags of what looks like marijuana. Scroll down for video . Baby-faced: This little boy has amassed more than 3,000 followers on Twitter with pictures like these . In many pictures he is smoking suspicious substances, with captions such as 'High Life' Backlash: The boy, from Memphis, has prompted a wave of critics calling his stunts 'sad' In one video he laughs and points the gun at the camera in an a",
+      "New Jersey Governor Chris Christie wasn't looking too presidential Tuesday night when he got into a heated debate with a veteran teacher at a town hall meeting. And now the state's largest teacher's union is calling him out for his 'bullying' behavior. 'He's always taken a very nasty and disrespectful tone with teachers and other individuals who dare to question him at these events,' Steve Wollmer of the NJ Education Association told NJ.com. 'It's the one thing that never seems to change.' Scroll Down for Video . Not being nice: New Jersey Gov Chris Christie (left) is being called a bully for "
+    ]
+  },
+  "team": [
+    {
+      "name": "Suraj Sirikonda (lead)",
+      "work": "Problem definition, data acquisition and cleaning, system architecture and diagrams, pipeline integration, Gradio demo",
+      "sections": "Abstract, 1, 2, 3, 5.1-5.2"
+    },
+    {
+      "name": "Badrinath Nooka",
+      "work": "TF-IDF + LR baseline, DistilBERT fine-tuning (length-bucketed training) and test evaluation, classification error analysis",
+      "sections": "4.2, 5.3, 5.7, 6.1"
+    },
+    {
+      "name": "Madhu Karishma",
+      "work": "NER evaluation on CoNLL-2003; Lead-3, TextRank, T5-small and DistilBART summarization with ROUGE evaluation",
+      "sections": "5.4-5.5, 6.2-6.3"
+    },
+    {
+      "name": "Preetham",
+      "work": "Extractive QA reader and SQuAD evaluation, semantic retrieval (TF-IDF vs MiniLM), result figures, discussion",
+      "sections": "4.1, 5.6, 6.4-6.6, 7, 8"
+    }
+  ],
+  "abstract": "Readers, analysts and media-monitoring teams face far more news than they can read, and existing tools either rely on brittle keyword rules or on expensive generative models that can hallucinate facts. This project presents NewsLens, a modular, multi-task Natural Language Processing pipeline that converts any English news article into a structured brief containing its topic, named entities, an abstractive summary, semantically related stories and extractive answers to user questions. We cleaned and de-duplicated 127,491 AG News articles (189,655 sentences) and fine-tuned a DistilBERT transformer for topic classification for one epoch on 20,000 articles, comparing it with a TF-IDF + logistic-regression baseline trained on the same 20,000 articles. The other stages use pre-trained transformer models without further training, each compared with an alternative on a public benchmark: CoNLL-2003 for named entity recognition, CNN/DailyMail for summarization, SQuAD v1.1 for question answering and the AG News test set for retrieval. The fine-tuned DistilBERT reached 91.32% accuracy, 91.60% macro-precision, 91.32% macro-recall and 91.34% macro-F1 on the 7,600-article test set, 1.15 accuracy points above TF-IDF + LR (90.17%). BERT-base-NER achieved 91.70% entity F1, DistilBART-CNN obtained the best ROUGE-1 (41.56 versus 39.75 for Lead-3), TinyRoBERTa reached 90.08 F1 on SQuAD, and MiniLM embeddings improved retrieval Precision@5 from 78.54% to 83.47% over TF-IDF. The complete system runs on a laptop CPU and is demonstrated through an interactive web application.",
+  "keywords": "Natural language processing, transformers, DistilBERT, fine-tuning, text classification, named entity recognition, abstractive summarization, question answering, semantic search, news analytics",
+  "sum_takeaway": "DistilBART beats Lead-3 by 1.81 ROUGE-1 points with shorter summaries (49.7 vs 78.2 words). Lead-3 stays strong because news puts the key facts first.",
+  "sum_notes": "For summarization we compared two extractive baselines, Lead-3 and TextRank, with two pre-trained abstractive transformers used as-is, T5-small and DistilBART, using ROUGE-1, ROUGE-2 and ROUGE-L on 100 CNN/DailyMail test articles. DistilBART is best on all three metrics, with ROUGE-1 of 41.56, but Lead-3 is close at 39.75, because journalists put the most important facts first. One caution: ROUGE does not measure factual accuracy. T5-small, for example, merged two facts into a statement the article does not make, which is why NewsLens keeps entities and answers extractive.",
+  "demo": {
+    "article": "The European Space Agency said on Tuesday that its new climate satellite will be launched next spring from the Guiana Space Centre in Kourou, French Guiana, aboard an Ariane 6 rocket. The satellite, built by Airbus Defence and Space in Toulouse, will measure sea levels and the thickness of polar ice with a radar altimeter. Agency officials told reporters in Paris that data from the mission will be shared free of charge with the World Meteorological Organization and with national weather services across Europe and Africa. The project is part of the Copernicus programme funded by the European Union, which aims to give governments better information for planning flood defences and managing water supplies as the climate warms.",
+    "question": "Which rocket will launch the satellite?",
+    "brief": {
+      "topic_scores": {
+        "Sci/Tech": 0.9785,
+        "Business": 0.0134,
+        "World": 0.0064,
+        "Sports": 0.0017
+      },
+      "entities": {
+        "Organization": [
+          "Airbus Defence and Space",
+          "European Space Agency",
+          "European Union",
+          "World Meteorological Organization"
+        ],
+        "Location": [
+          "Africa",
+          "Europe",
+          "French Guiana",
+          "Guiana Space Centre",
+          "Kourou",
+          "Paris",
+          "Toulouse"
+        ],
+        "Miscellaneous": [
+          "Ariane 6",
+          "Copernicus"
+        ]
+      },
+      "summary": "The European Space Agency says its new climate satellite will be launched next spring from the Guiana Space Centre in Kourou, French Guiana, aboard an Ariane 6 rocket . The satellite will measure sea levels and the thickness of polar ice with a radar altimeter .",
+      "related": [
+        {
+          "score": 0.47,
+          "topic": "Sci/Tech",
+          "text": "Agency reports climate change major problem Rising sea levels, disappearing glaciers in the Alps and more deadly heat waves are coming for Europeans because of global warming, Europes environmental agency warned Wednesda"
+        },
+        {
+          "score": 0.435,
+          "topic": "Sci/Tech",
+          "text": "European probe arrives to orbit moon PARIS - Europe 's dishwasher-sized spacecraft has entered a lunar orbit. The unmanned mission is the continent 's first voyage to the moon."
+        },
+        {
+          "score": 0.413,
+          "topic": "Sci/Tech",
+          "text": "Europe 's Mission to Moon Called Success In this artist 's rendition released by the European Space Agency, the European-made SMART-1 solar-powered satellite is seen nearing the Moon on its way to make the first comprehe"
+        },
+        {
+          "score": 0.392,
+          "topic": "Sci/Tech",
+          "text": "China launches science satellite China launched an experimental satellite into orbit Sunday, atop a Long March 2C carrier rocket; reported Xinhua, China 's government-run news agency."
+        },
+        {
+          "score": 0.392,
+          "topic": "Sci/Tech",
+          "text": "Exploring Andromeda (SPACE.com) SPACE.com - Although winter officially begins on Dec. 21 at 7:40 a.m. EST, one of the landmarks of the autumn sky is still readily visible, high toward the south around 7 p.m. local time."
+        }
+      ],
+      "topic": "Sci/Tech",
+      "qa": {
+        "answer": "Ariane 6",
+        "confidence": 0.81
+      }
+    }
+  }
+}

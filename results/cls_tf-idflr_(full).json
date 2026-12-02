@@ -1,0 +1,43 @@
+{
+  "model": "TF-IDF+LR (full)",
+  "accuracy": 0.9204,
+  "precision_macro": 0.9202,
+  "recall_macro": 0.9204,
+  "f1_macro": 0.9202,
+  "f1_per_class": {
+    "World": 0.9234,
+    "Sports": 0.9698,
+    "Business": 0.8909,
+    "Sci/Tech": 0.8968
+  },
+  "confusion_matrix": [
+    [
+      1736,
+      53,
+      63,
+      48
+    ],
+    [
+      19,
+      1864,
+      11,
+      6
+    ],
+    [
+      54,
+      12,
+      1687,
+      147
+    ],
+    [
+      51,
+      15,
+      126,
+      1708
+    ]
+  ],
+  "train_size": 114891,
+  "train_time_s": 57.8,
+  "inference_ms_per_article": 0.0016,
+  "parameters": 800004
+}

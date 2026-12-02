@@ -1,0 +1,97 @@
+{
+  "model": "DistilBERT (20k, 1 epoch)",
+  "accuracy": 0.9132,
+  "precision_macro": 0.916,
+  "recall_macro": 0.9132,
+  "f1_macro": 0.9134,
+  "f1_per_class": {
+    "World": 0.9122,
+    "Sports": 0.9765,
+    "Business": 0.8779,
+    "Sci/Tech": 0.8872
+  },
+  "confusion_matrix": [
+    [
+      1651,
+      46,
+      126,
+      77
+    ],
+    [
+      16,
+      1868,
+      13,
+      3
+    ],
+    [
+      30,
+      5,
+      1754,
+      111
+    ],
+    [
+      23,
+      7,
+      203,
+      1667
+    ]
+  ],
+  "train_size": 20000,
+  "epochs_trained": 1,
+  "train_steps": 625,
+  "val_acc_epoch1": 0.9102,
+  "loss_curve": [
+    {
+      "step": 50,
+      "loss": 1.2395
+    },
+    {
+      "step": 100,
+      "loss": 0.4626
+    },
+    {
+      "step": 150,
+      "loss": 0.3668
+    },
+    {
+      "step": 200,
+      "loss": 0.3348
+    },
+    {
+      "step": 250,
+      "loss": 0.2879
+    },
+    {
+      "step": 300,
+      "loss": 0.3507
+    },
+    {
+      "step": 350,
+      "loss": 0.3132
+    },
+    {
+      "step": 400,
+      "loss": 0.2904
+    },
+    {
+      "step": 450,
+      "loss": 0.2949
+    },
+    {
+      "step": 500,
+      "loss": 0.2491
+    },
+    {
+      "step": 550,
+      "loss": 0.2805
+    },
+    {
+      "step": 600,
+      "loss": 0.2388
+    }
+  ],
+  "inference_ms_per_article": 15.38,
+  "eval_device": "cpu",
+  "test_articles": 7600,
+  "parameters": 66956548
+}

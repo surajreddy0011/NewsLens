@@ -1,0 +1,17 @@
+torch>=2.2
+transformers>=4.40
+datasets>=2.19
+evaluate
+scikit-learn
+pandas
+numpy
+pyarrow
+matplotlib
+seaborn
+rouge-score
+seqeval
+sentence-transformers
+networkx
+nltk
+gradio
+accelerate

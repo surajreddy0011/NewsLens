@@ -1,0 +1,46 @@
+device: cpu
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 11881.88it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+epoch 1 step 50/625 loss 1.2395 elapsed 53s
+epoch 1 step 100/625 loss 0.4626 elapsed 109s
+epoch 1 step 150/625 loss 0.3668 elapsed 163s
+epoch 1 step 200/625 loss 0.3348 elapsed 213s
+epoch 1 step 250/625 loss 0.2879 elapsed 256s
+epoch 1 step 300/625 loss 0.3507 elapsed 299s
+epoch 1 step 350/625 loss 0.3132 elapsed 350s
+epoch 1 step 400/625 loss 0.2904 elapsed 413s
+epoch 1 step 450/625 loss 0.2949 elapsed 490s
+epoch 1 step 500/625 loss 0.2491 elapsed 594s
+epoch 1 step 550/625 loss 0.2805 elapsed 658s
+epoch 1 step 600/625 loss 0.2388 elapsed 738s
+== epoch 1 val_acc 0.9102
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.22it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.21it/s]
+epoch 2 step 50/625 loss 0.1728 elapsed 992s
+epoch 2 step 100/625 loss 0.1666 elapsed 1103s
+epoch 2 step 150/625 loss 0.1927 elapsed 1201s
+epoch 2 step 200/625 loss 0.1754 elapsed 1312s
+epoch 2 step 250/625 loss 0.1812 elapsed 1410s
+epoch 2 step 300/625 loss 0.1795 elapsed 1477s
+epoch 2 step 350/625 loss 0.1630 elapsed 1558s
+epoch 2 step 400/625 loss 0.1714 elapsed 1661s
+epoch 2 step 450/625 loss 0.1406 elapsed 1760s
+epoch 2 step 500/625 loss 0.1654 elapsed 1839s
+epoch 2 step 550/625 loss 0.1575 elapsed 1945s
+epoch 2 step 600/625 loss 0.1664 elapsed 2060s
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-51860-p11rsnyp'}
+  warnings.warn(

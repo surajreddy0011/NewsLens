@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "model": "Lead-3",
+      "rouge1": 39.75,
+      "rouge2": 16.67,
+      "rougeL": 24.92,
+      "avg_words": 78.2,
+      "ms_per_article": 0.5,
+      "n_articles": 100
+    },
+    {
+      "model": "TextRank",
+      "rouge1": 35.45,
+      "rouge2": 13.8,
+      "rougeL": 23.12,
+      "avg_words": 82.9,
+      "ms_per_article": 3.0,
+      "n_articles": 100
+    },
+    {
+      "model": "T5-small",
+      "rouge1": 37.66,
+      "rouge2": 15.89,
+      "rougeL": 25.87,
+      "avg_words": 43.2,
+      "ms_per_article": 1721.3,
+      "n_articles": 100
+    },
+    {
+      "model": "DistilBART-CNN-6-6",
+      "rouge1": 41.56,
+      "rouge2": 18.44,
+      "rougeL": 28.71,
+      "avg_words": 49.7,
+      "ms_per_article": 5700.1,
+      "n_articles": 100
+    }
+  ],
+  "examples": {
+    "Lead-3": [
+      "(CNN) I see signs of a revolution everywhere. I see it in the op-ed pages of the newspapers, and on the state ballots in nearly half the country. I see it in politicians who once preferred to play it safe with this explosive issue but are now willing to stake their political futures on it.",
+      "He looks barely teenage. But this child has amassed thousands of Twitter followers with his pictorial updates of 'gang life'. The baby-faced boy from Memphis, Tennessee, poses with guns, cash, and bags of what looks like marijuana.",
+      "New Jersey Governor Chris Christie wasn't looking too presidential Tuesday night when he got into a heated debate with a veteran teacher at a town hall meeting. And now the state's largest teacher's union is calling him out for his 'bullying' behavior. 'He's always taken a very nasty and disrespectful tone with teachers and other individuals who dare to question him at these events,' Steve Wollmer of the NJ Education Association told NJ.com."
+    ],
+    "TextRank": [
+      "I see this medical marijuana revolution in surprising places. The word revolution, comes from the Latin revolutio, to \"turn around.\" I had my own turn around a couple of years ago, and at the time it was a lonely place to hold a supportive position on medical marijuana. They want marijuana to be rescheduled.",
+      "Baby-faced: This little boy has amassed more than 3,000 followers on Twitter with pictures like these . In many pictures he is smoking suspicious substances, with captions such as 'High Life' Backlash: The boy, from Memphis, has prompted a wave of critics calling his stunts 'sad' In one video he laughs and points the gun at the camera in an apparent attempt to look menacing - as adults laugh in the background. Guns: The little boy, who appears to be barely teenage, regularly poses for his followers with guns .",
+      "'You do know that? 'I wanna know how you know that. Perhaps the reason why Wollmer and his union responded sharply to Christie's town hall meeting Tuesday night, is that he blamed the union for their role in the current pension system."
+    ],
+    "T5-small": [
+      "a majority of americans favor legalization, with 77% supporting it for medical purposes. a medical marijuana revolution has risen 11 points in the past few years alone. the revolution is burning white hot among young people, but also shows up among parents and grandparents.",
+      "the little boy, from Memphis, has amassed more than 3,000 followers on twitter. he regularly poses with guns, cash, and bags of what looks like marijuana.",
+      "'he's always taken a nasty and disrespectful tone with teachers and other individuals who dare to question him at these events,' said the state's largest teacher's union. the state originally wanted $8.9billion from the oil company, and Mooney says that would have had a huge impact on pensions for public employees."
+    ],
+    "DistilBART-CNN-6-6": [
+      "For the first time a majority, 53% of Americans favor its legalization, with 77% supporting it for medical purposes . Support for legalization has risen 11 points in the past few years alone .",
+      "Baby-faced boy from Memphis, Tennessee, poses with guns, cash, and bags of what looks like marijuana . Tweets include the phrases, 'I need a bad b****', 'f*** da police', and 'gang sh** n****' He has prompted a wave of critics calling his stunts 'sad'",
+      "New Jersey's largest teacher's union is calling him out for his 'bullying' behavior at a Tuesday night town hall meeting . Kathy Mooney, a high school English Teacher from Roselle Park, questioned Christie's decision-making behind a $225million legal settlement with oil company ExxonMobil . Christie settled the deal for"
+    ],
+    "reference": [
+      "CNN's Dr. Sanjay Gupta says we should legalize medical marijuana now .\nHe says he knows how easy it is do nothing \"because I did nothing for too long\"",
+      "Child has amassed thousands of Twitter followers with 'gang life' photos .\nIn one video he points gun at camera as adults look on unfazed .\nHis tweets have prompted backlash with calls for intervention .",
+      "The presidential hopeful held a town hall meeting in Kenilworth on Tuesday .\nDuring the meeting, high school English teacher Kathy Mooney got up to ask the governor a question about pensions .\nShe asked why he didn't seek a higher legal settlement in a case with ExxonMobil that would have contributed to the state's pension system .\nChristie responded by repeatedly asking how much Mooney knew about the deal instead of answering her question ."
+    ],
+    "article_start": [
+      "(CNN) I see signs of a revolution everywhere. I see it in the op-ed pages of the newspapers, and on the state ballots in nearly half the country. I see it in politicians who once preferred to play it safe with this explosive issue but are now willing to stake their political futures on it. I see the revolution in the eyes of sterling scientists, previously reluctant to dip a toe into this heavily stigmatized world, who are diving in head first. I see it in the new surgeon general who cites data showing just how helpful it can be. I see a revolution in the attitudes of everyday Americans. For t",
+      "He looks barely teenage. But this child has amassed thousands of Twitter followers with his pictorial updates of 'gang life'. The baby-faced boy from Memphis, Tennessee, poses with guns, cash, and bags of what looks like marijuana. Scroll down for video . Baby-faced: This little boy has amassed more than 3,000 followers on Twitter with pictures like these . In many pictures he is smoking suspicious substances, with captions such as 'High Life' Backlash: The boy, from Memphis, has prompted a wave of critics calling his stunts 'sad' In one video he laughs and points the gun at the camera in an a",
+      "New Jersey Governor Chris Christie wasn't looking too presidential Tuesday night when he got into a heated debate with a veteran teacher at a town hall meeting. And now the state's largest teacher's union is calling him out for his 'bullying' behavior. 'He's always taken a very nasty and disrespectful tone with teachers and other individuals who dare to question him at these events,' Steve Wollmer of the NJ Education Association told NJ.com. 'It's the one thing that never seems to change.' Scroll Down for Video . Not being nice: New Jersey Gov Chris Christie (left) is being called a bully for "
+    ]
+  }
+}

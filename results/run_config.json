@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "subset": 20000,
+  "max_len": 96,
+  "val_size": 5000,
+  "bert_epochs_trained": 1,
+  "bert_epochs_planned": 2,
+  "bert_steps": 625,
+  "bert_steps_planned": 1250,
+  "warmup_steps": 125,
+  "bert_batch": 32,
+  "bert_lr": 5e-05,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "bucket_mega": 50,
+  "bert_val": [
+    0.9102
+  ],
+  "loss_first": {
+    "step": 50,
+    "loss": 1.2395
+  },
+  "loss_last": {
+    "step": 600,
+    "loss": 0.2388
+  },
+  "eval_device": "cpu",
+  "len_coverage_pct": 98.9,
+  "mean_wordpieces": 50.5,
+  "tfidf": {
+    "ngram": "1-2",
+    "min_df": 2,
+    "max_features": 200000,
+    "C": 4.0,
+    "max_iter": 1000
+  },
+  "distilbert_arch": {
+    "layers": 6,
+    "dim": 768,
+    "heads": 12,
+    "hidden_dim": 3072,
+    "vocab": 30522,
+    "dropout": 0.1,
+    "cls_dropout": 0.2
+  },
+  "pipeline": {
+    "ner_threshold": 0.8,
+    "min_words_abstractive": 60,
+    "gen_min": 20,
+    "gen_max": 90,
+    "beams": 4,
+    "no_repeat_ngram": 3,
+    "sum_max_input": 512,
+    "qa_window": 384,
+    "qa_stride": 128,
+    "qa_nbest": 20,
+    "qa_max_answer": 30,
+    "related_k": 5,
+    "min_article_words": 5,
+    "emb_dim": 384,
+    "index_size": 7600
+  },
+  "sum_eval_n": 100,
+  "ner_eval_n": 1000,
+  "qa_eval_n": 1000
+}

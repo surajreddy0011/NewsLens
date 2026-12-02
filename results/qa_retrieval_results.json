@@ -1,0 +1,38 @@
+{
+  "qa": [
+    {
+      "model": "DistilBERT-SQuAD",
+      "hf_id": "distilbert/distilbert-base-cased-distilled-squad",
+      "exact_match": 79.1,
+      "f1": 86.79,
+      "ms_per_question": 68.5,
+      "parameters": 65192450,
+      "n_questions": 1000
+    },
+    {
+      "model": "TinyRoBERTa-SQuAD2",
+      "hf_id": "deepset/tinyroberta-squad2",
+      "exact_match": 82.2,
+      "f1": 90.08,
+      "ms_per_question": 68.7,
+      "parameters": 81529346,
+      "n_questions": 1000
+    }
+  ],
+  "retrieval": [
+    {
+      "model": "TF-IDF cosine",
+      "P@5": 0.7854,
+      "P@10": 0.7543,
+      "MRR": 0.8902,
+      "index_time_s": 3.7
+    },
+    {
+      "model": "MiniLM-L6 (SBERT)",
+      "P@5": 0.8347,
+      "P@10": 0.8202,
+      "MRR": 0.9063,
+      "index_time_s": 43.7
+    }
+  ]
+}

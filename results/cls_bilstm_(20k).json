@@ -1,0 +1,60 @@
+{
+  "model": "BiLSTM (20k)",
+  "accuracy": 0.8646,
+  "precision_macro": 0.8652,
+  "recall_macro": 0.8646,
+  "f1_macro": 0.8641,
+  "f1_per_class": {
+    "World": 0.8607,
+    "Sports": 0.9266,
+    "Business": 0.832,
+    "Sci/Tech": 0.8372
+  },
+  "confusion_matrix": [
+    [
+      1696,
+      76,
+      80,
+      48
+    ],
+    [
+      86,
+      1781,
+      18,
+      15
+    ],
+    [
+      144,
+      35,
+      1577,
+      144
+    ],
+    [
+      115,
+      52,
+      216,
+      1517
+    ]
+  ],
+  "train_size": 20000,
+  "train_time_s": 201.9,
+  "inference_ms_per_article": 1.9886,
+  "parameters": 4105220,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8132819554328918,
+      "val_acc": 0.836
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3605472993850708,
+      "val_acc": 0.869
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.22638243203163147,
+      "val_acc": 0.8708
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+.venv/
+data/
+models/
+docs/build/node_modules/
+__pycache__/
+.DS_Store
+.env
+.venv/
+data/
+models/
+docs/build/node_modules/
+__pycache__/
+.DS_Store
+.env
